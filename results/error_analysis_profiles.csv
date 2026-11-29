@@ -1,0 +1,58 @@
+comparison,group,group_size,dimension,category,count
+EPSS-only vs XGBoost v3,all KEV positives,354,cvss_severity_band,CRITICAL,146
+EPSS-only vs XGBoost v3,all KEV positives,354,cvss_severity_band,HIGH,169
+EPSS-only vs XGBoost v3,all KEV positives,354,cvss_severity_band,LOW,1
+EPSS-only vs XGBoost v3,all KEV positives,354,cvss_severity_band,MEDIUM,38
+EPSS-only vs XGBoost v3,all KEV positives,354,publication_year,2024,160
+EPSS-only vs XGBoost v3,all KEV positives,354,publication_year,2025,194
+EPSS-only vs XGBoost v3,all KEV positives,354,historical_epss_score,yes,354
+EPSS-only vs XGBoost v3,all KEV positives,354,cwe_group_top5,1. CWE_Other_Grouped,195
+EPSS-only vs XGBoost v3,all KEV positives,354,cwe_group_top5,2. CWE-416,23
+EPSS-only vs XGBoost v3,all KEV positives,354,cwe_group_top5,3. CWE-78,22
+EPSS-only vs XGBoost v3,all KEV positives,354,cwe_group_top5,4. CWE-22,19
+EPSS-only vs XGBoost v3,all KEV positives,354,cwe_group_top5,5. CWE-787,18
+EPSS-only vs XGBoost v3,all KEV positives,354,cwe_group_top5,all other (13 groups),77
+EPSS-only vs XGBoost v3,both,127,cvss_severity_band,CRITICAL,80
+EPSS-only vs XGBoost v3,both,127,cvss_severity_band,HIGH,47
+EPSS-only vs XGBoost v3,both,127,publication_year,2024,41
+EPSS-only vs XGBoost v3,both,127,publication_year,2025,86
+EPSS-only vs XGBoost v3,both,127,historical_epss_score,yes,127
+EPSS-only vs XGBoost v3,both,127,cwe_group_top5,1. CWE_Other_Grouped,78
+EPSS-only vs XGBoost v3,both,127,cwe_group_top5,2. CWE-78,15
+EPSS-only vs XGBoost v3,both,127,cwe_group_top5,3. CWE-22,6
+EPSS-only vs XGBoost v3,both,127,cwe_group_top5,4. CWE-416,6
+EPSS-only vs XGBoost v3,both,127,cwe_group_top5,5. CWE-787,5
+EPSS-only vs XGBoost v3,both,127,cwe_group_top5,all other (7 groups),17
+EPSS-only vs XGBoost v3,only EPSS-only,64,cvss_severity_band,CRITICAL,12
+EPSS-only vs XGBoost v3,only EPSS-only,64,cvss_severity_band,HIGH,39
+EPSS-only vs XGBoost v3,only EPSS-only,64,cvss_severity_band,MEDIUM,13
+EPSS-only vs XGBoost v3,only EPSS-only,64,publication_year,2024,30
+EPSS-only vs XGBoost v3,only EPSS-only,64,publication_year,2025,34
+EPSS-only vs XGBoost v3,only EPSS-only,64,historical_epss_score,yes,64
+EPSS-only vs XGBoost v3,only EPSS-only,64,cwe_group_top5,1. CWE_Other_Grouped,36
+EPSS-only vs XGBoost v3,only EPSS-only,64,cwe_group_top5,2. CWE-89,4
+EPSS-only vs XGBoost v3,only EPSS-only,64,cwe_group_top5,3. CWE-125,3
+EPSS-only vs XGBoost v3,only EPSS-only,64,cwe_group_top5,4. CWE-20,3
+EPSS-only vs XGBoost v3,only EPSS-only,64,cwe_group_top5,5. CWE-284,3
+EPSS-only vs XGBoost v3,only EPSS-only,64,cwe_group_top5,all other (11 groups),15
+EPSS-only vs XGBoost v3,only XGBoost v3,13,cvss_severity_band,CRITICAL,8
+EPSS-only vs XGBoost v3,only XGBoost v3,13,cvss_severity_band,HIGH,5
+EPSS-only vs XGBoost v3,only XGBoost v3,13,publication_year,2024,12
+EPSS-only vs XGBoost v3,only XGBoost v3,13,publication_year,2025,1
+EPSS-only vs XGBoost v3,only XGBoost v3,13,historical_epss_score,yes,13
+EPSS-only vs XGBoost v3,only XGBoost v3,13,cwe_group_top5,1. CWE-416,7
+EPSS-only vs XGBoost v3,only XGBoost v3,13,cwe_group_top5,2. CWE-22,5
+EPSS-only vs XGBoost v3,only XGBoost v3,13,cwe_group_top5,3. CWE-78,1
+EPSS-only vs XGBoost v3,neither,150,cvss_severity_band,CRITICAL,46
+EPSS-only vs XGBoost v3,neither,150,cvss_severity_band,HIGH,78
+EPSS-only vs XGBoost v3,neither,150,cvss_severity_band,LOW,1
+EPSS-only vs XGBoost v3,neither,150,cvss_severity_band,MEDIUM,25
+EPSS-only vs XGBoost v3,neither,150,publication_year,2024,77
+EPSS-only vs XGBoost v3,neither,150,publication_year,2025,73
+EPSS-only vs XGBoost v3,neither,150,historical_epss_score,yes,150
+EPSS-only vs XGBoost v3,neither,150,cwe_group_top5,1. CWE_Other_Grouped,81
+EPSS-only vs XGBoost v3,neither,150,cwe_group_top5,2. CWE-787,12
+EPSS-only vs XGBoost v3,neither,150,cwe_group_top5,3. CWE-416,8
+EPSS-only vs XGBoost v3,neither,150,cwe_group_top5,4. CWE-79,8
+EPSS-only vs XGBoost v3,neither,150,cwe_group_top5,5. CWE-22,7
+EPSS-only vs XGBoost v3,neither,150,cwe_group_top5,all other (12 groups),34

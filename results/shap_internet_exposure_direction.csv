@@ -1,0 +1,3 @@
+value,n,mean_shap,sample_rows
+Internal-only,8040,0.0035833486,20000
+Internet-facing,11960,-0.0023174402,20000

@@ -1,0 +1,263 @@
+file,notebook_cell,what_it_shows,displayed_value,source_file_checked,match
+N1.png,In [14],"NVD records loaded, 2016-2026","272,919","notebook merge cell output, In [10]",yes
+N1.png,In [14],records after removing Rejected,"256,196","notebook merge cell output, In [10]",yes
+N1.png,In [14],"final records 2016-2025 (expected 235,387)","235,387","results/split_summary.csv (all, n_rows)",yes
+N1.png,In [14],records with a historical EPSS score,"157,486",data/processed/features.parquet (epss_score not null),yes
+N1.png,In [14],KEV positives 2016-2025,"1,353","results/split_summary.csv (all, kev_positive)",yes
+N2.png,In [15],train first year,2016,results/split_summary.csv,yes
+N2.png,In [15],train last year,2022,results/split_summary.csv,yes
+N2.png,In [15],train records,118451,results/split_summary.csv,yes
+N2.png,In [15],train KEV positives,835,results/split_summary.csv,yes
+N2.png,In [15],train KEV rate %,0.705,results/split_summary.csv,yes
+N2.png,In [15],validation first year,2023,results/split_summary.csv,yes
+N2.png,In [15],validation last year,2023,results/split_summary.csv,yes
+N2.png,In [15],validation records,28817,results/split_summary.csv,yes
+N2.png,In [15],validation KEV positives,164,results/split_summary.csv,yes
+N2.png,In [15],validation KEV rate %,0.569,results/split_summary.csv,yes
+N2.png,In [15],test first year,2024,results/split_summary.csv,yes
+N2.png,In [15],test last year,2025,results/split_summary.csv,yes
+N2.png,In [15],test records,88119,results/split_summary.csv,yes
+N2.png,In [15],test KEV positives,354,results/split_summary.csv,yes
+N2.png,In [15],test KEV rate %,0.402,results/split_summary.csv,yes
+N2.png,In [15],all first year,2016,results/split_summary.csv,yes
+N2.png,In [15],all last year,2025,results/split_summary.csv,yes
+N2.png,In [15],all records,235387,results/split_summary.csv,yes
+N2.png,In [15],all KEV positives,1353,results/split_summary.csv,yes
+N2.png,In [15],all KEV rate %,0.575,results/split_summary.csv,yes
+N3.png,In [16],"current EPSS coverage %, train, non-KEV",100.0,"notebook_outputs/data/processed/merged_cves.parquet (current EPSS, rebuilt from raw)",yes
+N3.png,In [16],"current EPSS coverage %, train, KEV positives",100.0,"notebook_outputs/data/processed/merged_cves.parquet (current EPSS, rebuilt from raw)",yes
+N3.png,In [16],"current EPSS coverage %, train, all records",100.0,"notebook_outputs/data/processed/merged_cves.parquet (current EPSS, rebuilt from raw)",yes
+N3.png,In [16],"current EPSS coverage %, validation, non-KEV",100.0,"notebook_outputs/data/processed/merged_cves.parquet (current EPSS, rebuilt from raw)",yes
+N3.png,In [16],"current EPSS coverage %, validation, KEV positives",100.0,"notebook_outputs/data/processed/merged_cves.parquet (current EPSS, rebuilt from raw)",yes
+N3.png,In [16],"current EPSS coverage %, validation, all records",100.0,"notebook_outputs/data/processed/merged_cves.parquet (current EPSS, rebuilt from raw)",yes
+N3.png,In [16],"current EPSS coverage %, test, non-KEV",100.0,"notebook_outputs/data/processed/merged_cves.parquet (current EPSS, rebuilt from raw)",yes
+N3.png,In [16],"current EPSS coverage %, test, KEV positives",100.0,"notebook_outputs/data/processed/merged_cves.parquet (current EPSS, rebuilt from raw)",yes
+N3.png,In [16],"current EPSS coverage %, test, all records",100.0,"notebook_outputs/data/processed/merged_cves.parquet (current EPSS, rebuilt from raw)",yes
+N3.png,In [16],"current EPSS coverage %, All, non-KEV",100.0,"notebook_outputs/data/processed/merged_cves.parquet (current EPSS, rebuilt from raw)",yes
+N3.png,In [16],"current EPSS coverage %, All, KEV positives",100.0,"notebook_outputs/data/processed/merged_cves.parquet (current EPSS, rebuilt from raw)",yes
+N3.png,In [16],"current EPSS coverage %, All, all records",100.0,"notebook_outputs/data/processed/merged_cves.parquet (current EPSS, rebuilt from raw)",yes
+N3.png,In [16],"historical EPSS coverage %, train, non-KEV",34.7,data/processed/features.parquet (epss_score not null),yes
+N3.png,In [16],"historical EPSS coverage %, train, KEV positives",34.7,data/processed/features.parquet (epss_score not null),yes
+N3.png,In [16],"historical EPSS coverage %, train, all records",34.7,data/processed/features.parquet (epss_score not null),yes
+N3.png,In [16],"historical EPSS coverage %, validation, non-KEV",100.0,data/processed/features.parquet (epss_score not null),yes
+N3.png,In [16],"historical EPSS coverage %, validation, KEV positives",100.0,data/processed/features.parquet (epss_score not null),yes
+N3.png,In [16],"historical EPSS coverage %, validation, all records",100.0,data/processed/features.parquet (epss_score not null),yes
+N3.png,In [16],"historical EPSS coverage %, test, non-KEV",99.4,data/processed/features.parquet (epss_score not null),yes
+N3.png,In [16],"historical EPSS coverage %, test, KEV positives",100.0,data/processed/features.parquet (epss_score not null),yes
+N3.png,In [16],"historical EPSS coverage %, test, all records",99.4,data/processed/features.parquet (epss_score not null),yes
+N3.png,In [16],"historical EPSS coverage %, All, non-KEV",66.9,data/processed/features.parquet (epss_score not null),yes
+N3.png,In [16],"historical EPSS coverage %, All, KEV positives",59.7,data/processed/features.parquet (epss_score not null),yes
+N3.png,In [16],"historical EPSS coverage %, All, all records",66.9,data/processed/features.parquet (epss_score not null),yes
+N4.png,In [32],v1 negatives in train,"117,616","notebook v1 training output, In [25]",yes
+N4.png,In [32],v1 positives in train,835,"notebook v1 training output, In [25]",yes
+N4.png,In [32],v1 scale_pos_weight,140.86,"notebook v1 training output, In [25]",yes
+N4.png,In [32],search grid value 1,1,"src/tune_xgboost.py build_search_space on the 60,000-row sample of data/processed/features.parquet",yes
+N4.png,In [32],search grid value 2,11.77,"src/tune_xgboost.py build_search_space on the 60,000-row sample of data/processed/features.parquet",yes
+N4.png,In [32],search grid value 3,20,"src/tune_xgboost.py build_search_space on the 60,000-row sample of data/processed/features.parquet",yes
+N4.png,In [32],search grid value 4,50,"src/tune_xgboost.py build_search_space on the 60,000-row sample of data/processed/features.parquet",yes
+N4.png,In [32],search grid value 5,100,"src/tune_xgboost.py build_search_space on the 60,000-row sample of data/processed/features.parquet",yes
+N4.png,In [32],search grid value 6,138.53,"src/tune_xgboost.py build_search_space on the 60,000-row sample of data/processed/features.parquet",yes
+N4.png,In [32],scale_pos_weight chosen by the search,1.0,"results/mlflow_runs.csv (v2 tuned, params.scale_pos_weight)",yes
+N5.png,In [33],candidates (expected 40),40,"results/mlflow_runs.csv (v2 tuned, params.tuning)",yes
+N5.png,In [33],"search sample size (expected 60,000)","60,000",src/tune_xgboost.py SEARCH_TRAIN_SAMPLE_SIZE,yes
+N5.png,In [33],best scale_pos_weight,1,"results/mlflow_runs.csv (v2 tuned, params.scale_pos_weight)",yes
+N5.png,In [33],best max_depth,5,"results/mlflow_runs.csv (v2 tuned, params.max_depth)",yes
+N5.png,In [33],best learning_rate,0.02347,"results/mlflow_runs.csv (v2 tuned, params.learning_rate)",yes
+N5.png,In [33],best min_child_weight,7,"results/mlflow_runs.csv (v2 tuned, params.min_child_weight)",yes
+N5.png,In [33],best n_estimators,120,"results/mlflow_runs.csv (v2 tuned, params.n_estimators)",yes
+N5.png,In [33],best subsample,0.626,"results/mlflow_runs.csv (v2 tuned, params.subsample)",yes
+N5.png,In [33],"v2 tuned PR-AUC, test (refit on full train)",0.1958,results/baseline_comparison.csv,yes
+N5.png,In [33],"v2 tuned PR-AUC, validation (refit on full train)",0.1615,results/baseline_comparison.csv,yes
+N6.png,In [42],validation threshold (expected 0.0246),0.0246,results/threshold_analysis.csv,yes
+N6.png,In [42],validation precision,0.2139,results/threshold_analysis.csv,yes
+N6.png,In [42],validation recall,0.2622,results/threshold_analysis.csv,yes
+N6.png,In [42],validation f2,0.2509,results/threshold_analysis.csv,yes
+N6.png,In [42],test threshold (expected 0.0246),0.0246,results/threshold_analysis.csv,yes
+N6.png,In [42],test precision,0.1122,results/threshold_analysis.csv,yes
+N6.png,In [42],test recall,0.3955,results/threshold_analysis.csv,yes
+N6.png,In [42],test f2,0.2628,results/threshold_analysis.csv,yes
+N7.png,In [43],EPSS-only test pr_auc,0.2779,results/baseline_comparison.csv,yes
+N7.png,In [43],EPSS-only test roc_auc,0.8789,results/baseline_comparison.csv,yes
+N7.png,In [43],Logistic Regression test pr_auc,0.2373,results/baseline_comparison.csv,yes
+N7.png,In [43],Logistic Regression test roc_auc,0.8873,results/baseline_comparison.csv,yes
+N7.png,In [43],XGBoost v3 test pr_auc,0.2068,results/baseline_comparison.csv,yes
+N7.png,In [43],XGBoost v3 test roc_auc,0.8563,results/baseline_comparison.csv,yes
+N7.png,In [43],Scoring v2 test pr_auc,0.0741,results/baseline_comparison.csv,yes
+N7.png,In [43],Scoring v2 test roc_auc,0.7428,results/baseline_comparison.csv,yes
+N7.png,In [43],CVSS-only test pr_auc,0.0129,results/baseline_comparison.csv,yes
+N7.png,In [43],CVSS-only test roc_auc,0.7559,results/baseline_comparison.csv,yes
+N8.png,In [44],EPSS-only minus XGBoost v3 point_estimate,0.0711,results/bootstrap_pr_auc.csv,yes
+N8.png,In [44],EPSS-only minus XGBoost v3 ci_lower_95,0.0359,results/bootstrap_pr_auc.csv,yes
+N8.png,In [44],EPSS-only minus XGBoost v3 ci_upper_95,0.1009,results/bootstrap_pr_auc.csv,yes
+N8.png,In [44],EPSS-only minus Logistic Regression point_estimate,0.0406,results/bootstrap_pr_auc.csv,yes
+N8.png,In [44],EPSS-only minus Logistic Regression ci_lower_95,0.0204,results/bootstrap_pr_auc.csv,yes
+N8.png,In [44],EPSS-only minus Logistic Regression ci_upper_95,0.0615,results/bootstrap_pr_auc.csv,yes
+N8.png,In [44],Logistic Regression minus XGBoost v3 point_estimate,0.0305,results/bootstrap_pr_auc.csv,yes
+N8.png,In [44],Logistic Regression minus XGBoost v3 ci_lower_95,0.0040,results/bootstrap_pr_auc.csv,yes
+N8.png,In [44],Logistic Regression minus XGBoost v3 ci_upper_95,0.0539,results/bootstrap_pr_auc.csv,yes
+N9.png,In [49],CVE-2017-0144 (EternalBlue) P(KEV),0.2366,results/shap_validation_numbers.csv,yes
+N9.png,In [49],CVE-2017-0144 driver 1 vulnerability_age_days SHAP,1.6972,results/shap_validation_numbers.csv,yes
+N9.png,In [49],CVE-2017-0144 driver 2 cvss_version SHAP,0.7460,results/shap_validation_numbers.csv,yes
+N9.png,In [49],CVE-2017-0144 driver 3 cwe_id_grouped SHAP,0.6004,results/shap_validation_numbers.csv,yes
+N9.png,In [49],CVE-2020-1472 (Zerologon) P(KEV),0.0228,results/shap_validation_numbers.csv,yes
+N9.png,In [49],CVE-2020-1472 driver 1 cvss_version SHAP,0.4905,results/shap_validation_numbers.csv,yes
+N9.png,In [49],CVE-2020-1472 driver 2 cvss_base_score SHAP,0.3777,results/shap_validation_numbers.csv,yes
+N9.png,In [49],CVE-2020-1472 driver 3 cvss_impact_score SHAP,0.3698,results/shap_validation_numbers.csv,yes
+N9.png,In [49],CVE-2019-0708 (BlueKeep) P(KEV),0.0888,results/shap_validation_numbers.csv,yes
+N9.png,In [49],CVE-2019-0708 driver 1 vulnerability_age_days SHAP,0.7524,results/shap_validation_numbers.csv,yes
+N9.png,In [49],CVE-2019-0708 driver 2 cvss_version SHAP,0.6510,results/shap_validation_numbers.csv,yes
+N9.png,In [49],CVE-2019-0708 driver 3 cvss_base_score SHAP,0.3786,results/shap_validation_numbers.csv,yes
+N9.png,In [49],CVE-2021-44228 (Log4Shell) P(KEV),0.3539,results/shap_validation_numbers.csv,yes
+N9.png,In [49],CVE-2021-44228 driver 1 epss_score SHAP,1.8134,results/shap_validation_numbers.csv,yes
+N9.png,In [49],CVE-2021-44228 driver 2 cvss_version SHAP,0.7167,results/shap_validation_numbers.csv,yes
+N9.png,In [49],CVE-2021-44228 driver 3 cvss_impact_score SHAP,0.5499,results/shap_validation_numbers.csv,yes
+N9.png,In [49],CVE-2021-34527 (PrintNightmare) P(KEV),0.1499,results/shap_validation_numbers.csv,yes
+N9.png,In [49],CVE-2021-34527 driver 1 epss_score SHAP,1.6642,results/shap_validation_numbers.csv,yes
+N9.png,In [49],CVE-2021-34527 driver 2 cvss_version SHAP,0.6709,results/shap_validation_numbers.csv,yes
+N9.png,In [49],CVE-2021-34527 driver 3 cvss_impact_score SHAP,0.5110,results/shap_validation_numbers.csv,yes
+N10.png,In [69],cvss_version mean |SHAP| rank,1,results/shap_mean_abs.csv,yes
+N10.png,In [69],"cvss_version validation PR-AUC change with its group removed (CVSS-derived (score, subscores, version, vector metrics))",0.0600,results/xgboost_v3_feature_ablation.csv,yes
+N10.png,In [69],vulnerability_age_days mean |SHAP| rank,2,results/shap_mean_abs.csv,yes
+N10.png,In [69],vulnerability_age_days validation PR-AUC change with its group removed (Vulnerability age),0.0183,results/xgboost_v3_feature_ablation.csv,yes
+N10.png,In [69],cvss_impact_score mean |SHAP| rank,3,results/shap_mean_abs.csv,yes
+N10.png,In [69],"cvss_impact_score validation PR-AUC change with its group removed (CVSS-derived (score, subscores, version, vector metrics))",0.0600,results/xgboost_v3_feature_ablation.csv,yes
+N10.png,In [69],cwe_id_grouped mean |SHAP| rank,4,results/shap_mean_abs.csv,yes
+N10.png,In [69],cwe_id_grouped validation PR-AUC change with its group removed (CWE category (grouped)),0.0164,results/xgboost_v3_feature_ablation.csv,yes
+N10.png,In [69],cvss_base_score mean |SHAP| rank,5,results/shap_mean_abs.csv,yes
+N10.png,In [69],"cvss_base_score validation PR-AUC change with its group removed (CVSS-derived (score, subscores, version, vector metrics))",0.0600,results/xgboost_v3_feature_ablation.csv,yes
+N10.png,In [69],epss_percentile mean |SHAP| rank,6,results/shap_mean_abs.csv,yes
+N10.png,In [69],"epss_percentile validation PR-AUC change with its group removed (EPSS (score, percentile))",0.1487,results/xgboost_v3_feature_ablation.csv,yes
+N10.png,In [69],epss_score mean |SHAP| rank,7,results/shap_mean_abs.csv,yes
+N10.png,In [69],"epss_score validation PR-AUC change with its group removed (EPSS (score, percentile))",0.1487,results/xgboost_v3_feature_ablation.csv,yes
+N10.png,In [69],confidentiality_impact mean |SHAP| rank,8,results/shap_mean_abs.csv,yes
+N10.png,In [69],"confidentiality_impact validation PR-AUC change with its group removed (CVSS-derived (score, subscores, version, vector metrics))",0.0600,results/xgboost_v3_feature_ablation.csv,yes
+N10.png,In [69],cvss_exploitability_score mean |SHAP| rank,9,results/shap_mean_abs.csv,yes
+N10.png,In [69],"cvss_exploitability_score validation PR-AUC change with its group removed (CVSS-derived (score, subscores, version, vector metrics))",0.0600,results/xgboost_v3_feature_ablation.csv,yes
+N10.png,In [69],system_criticality mean |SHAP| rank,10,results/shap_mean_abs.csv,yes
+N10.png,In [69],"system_criticality validation PR-AUC change with its group removed (Simulated contextual factors (criticality, exposure, firewall))",0.0115,results/xgboost_v3_feature_ablation.csv,yes
+N10.png,In [69],privileges_required mean |SHAP| rank,11,results/shap_mean_abs.csv,yes
+N10.png,In [69],"privileges_required validation PR-AUC change with its group removed (CVSS-derived (score, subscores, version, vector metrics))",0.0600,results/xgboost_v3_feature_ablation.csv,yes
+N10.png,In [69],availability_impact mean |SHAP| rank,12,results/shap_mean_abs.csv,yes
+N10.png,In [69],"availability_impact validation PR-AUC change with its group removed (CVSS-derived (score, subscores, version, vector metrics))",0.0600,results/xgboost_v3_feature_ablation.csv,yes
+N10.png,In [69],firewall_depth mean |SHAP| rank,13,results/shap_mean_abs.csv,yes
+N10.png,In [69],"firewall_depth validation PR-AUC change with its group removed (Simulated contextual factors (criticality, exposure, firewall))",0.0115,results/xgboost_v3_feature_ablation.csv,yes
+N10.png,In [69],integrity_impact mean |SHAP| rank,14,results/shap_mean_abs.csv,yes
+N10.png,In [69],"integrity_impact validation PR-AUC change with its group removed (CVSS-derived (score, subscores, version, vector metrics))",0.0600,results/xgboost_v3_feature_ablation.csv,yes
+N10.png,In [69],attack_vector mean |SHAP| rank,15,results/shap_mean_abs.csv,yes
+N10.png,In [69],"attack_vector validation PR-AUC change with its group removed (CVSS-derived (score, subscores, version, vector metrics))",0.0600,results/xgboost_v3_feature_ablation.csv,yes
+N10.png,In [69],user_interaction mean |SHAP| rank,16,results/shap_mean_abs.csv,yes
+N10.png,In [69],"user_interaction validation PR-AUC change with its group removed (CVSS-derived (score, subscores, version, vector metrics))",0.0600,results/xgboost_v3_feature_ablation.csv,yes
+N10.png,In [69],internet_exposure mean |SHAP| rank,17,results/shap_mean_abs.csv,yes
+N10.png,In [69],"internet_exposure validation PR-AUC change with its group removed (Simulated contextual factors (criticality, exposure, firewall))",0.0115,results/xgboost_v3_feature_ablation.csv,yes
+N10.png,In [69],attack_complexity mean |SHAP| rank,18,results/shap_mean_abs.csv,yes
+N10.png,In [69],"attack_complexity validation PR-AUC change with its group removed (CVSS-derived (score, subscores, version, vector metrics))",0.0600,results/xgboost_v3_feature_ablation.csv,yes
+N10.png,In [69],scope mean |SHAP| rank,19,results/shap_mean_abs.csv,yes
+N10.png,In [69],"scope validation PR-AUC change with its group removed (CVSS-derived (score, subscores, version, vector metrics))",0.0600,results/xgboost_v3_feature_ablation.csv,yes
+N10.png,In [69],"cvss_version validation PR-AUC change, removed alone",0.0071,results/v3_comparison_no_cvss_version.csv,yes
+N11.png,In [70],EPSS-only vs XGBoost v3: flags,1248,results/error_analysis_overlap.csv,yes
+N11.png,In [70],EPSS-only vs XGBoost v3: kev_positives,354,results/error_analysis_overlap.csv,yes
+N11.png,In [70],EPSS-only vs XGBoost v3: a_caught,191,results/error_analysis_overlap.csv,yes
+N11.png,In [70],EPSS-only vs XGBoost v3: b_caught,140,results/error_analysis_overlap.csv,yes
+N11.png,In [70],EPSS-only vs XGBoost v3: both,127,results/error_analysis_overlap.csv,yes
+N11.png,In [70],EPSS-only vs XGBoost v3: only_a,64,results/error_analysis_overlap.csv,yes
+N11.png,In [70],EPSS-only vs XGBoost v3: only_b,13,results/error_analysis_overlap.csv,yes
+N11.png,In [70],EPSS-only vs XGBoost v3: neither,150,results/error_analysis_overlap.csv,yes
+N11.png,In [70],EPSS-only vs Logistic Regression: flags,1248,results/error_analysis_overlap.csv,yes
+N11.png,In [70],EPSS-only vs Logistic Regression: kev_positives,354,results/error_analysis_overlap.csv,yes
+N11.png,In [70],EPSS-only vs Logistic Regression: a_caught,191,results/error_analysis_overlap.csv,yes
+N11.png,In [70],EPSS-only vs Logistic Regression: b_caught,157,results/error_analysis_overlap.csv,yes
+N11.png,In [70],EPSS-only vs Logistic Regression: both,140,results/error_analysis_overlap.csv,yes
+N11.png,In [70],EPSS-only vs Logistic Regression: only_a,51,results/error_analysis_overlap.csv,yes
+N11.png,In [70],EPSS-only vs Logistic Regression: only_b,17,results/error_analysis_overlap.csv,yes
+N11.png,In [70],EPSS-only vs Logistic Regression: neither,146,results/error_analysis_overlap.csv,yes
+N12.png,In [71],"Brier XGBoost v3, test: n",88119,results/calibration.csv,yes
+N12.png,In [71],"Brier XGBoost v3, test",0.00367,results/calibration.csv,yes
+N12.png,In [71],"Brier Logistic Regression, test: n",88119,results/calibration.csv,yes
+N12.png,In [71],"Brier Logistic Regression, test",0.00349,results/calibration.csv,yes
+N12.png,In [71],"Brier EPSS-only, test, rows with EPSS: n",87588,results/calibration.csv,yes
+N12.png,In [71],"Brier EPSS-only, test, rows with EPSS",0.00347,results/calibration.csv,yes
+N12.png,In [71],"Brier XGBoost v3, test, rows with EPSS: n",87588,results/calibration.csv,yes
+N12.png,In [71],"Brier XGBoost v3, test, rows with EPSS",0.00369,results/calibration.csv,yes
+N12.png,In [71],"Brier Logistic Regression, test, rows with EPSS: n",87588,results/calibration.csv,yes
+N12.png,In [71],"Brier Logistic Regression, test, rows with EPSS",0.00351,results/calibration.csv,yes
+N12.png,In [71],"Brier constant at test base rate, test: n",88119,results/calibration.csv,yes
+N12.png,In [71],"Brier constant at test base rate, test",0.00400,results/calibration.csv,yes
+N12.png,In [71],XGBoost v3 validation mean predicted,0.00565,results/calibration.csv,yes
+N12.png,In [71],XGBoost v3 validation base rate,0.00569,results/split_summary.csv (kev_positive / n_rows),yes
+N12.png,In [71],XGBoost v3 validation mean / base,0.99245,results/calibration.csv,yes
+N12.png,In [71],Logistic Regression validation mean predicted,0.00427,results/calibration.csv,yes
+N12.png,In [71],Logistic Regression validation base rate,0.00569,results/split_summary.csv (kev_positive / n_rows),yes
+N12.png,In [71],Logistic Regression validation mean / base,0.75034,results/calibration.csv,yes
+N12.png,In [71],XGBoost v3 test mean predicted,0.00609,results/calibration.csv,yes
+N12.png,In [71],XGBoost v3 test base rate,0.00402,results/split_summary.csv (kev_positive / n_rows),yes
+N12.png,In [71],XGBoost v3 test mean / base,1.51482,results/calibration.csv,yes
+N12.png,In [71],Logistic Regression test mean predicted,0.00356,results/calibration.csv,yes
+N12.png,In [71],Logistic Regression test base rate,0.00402,results/split_summary.csv (kev_positive / n_rows),yes
+N12.png,In [71],Logistic Regression test mean / base,0.88538,results/calibration.csv,yes
+N10.png,In [69],sign check: +0.0115 shown for 3 feature(s),+0.0115 x 3,results/feature_provenance_audit.csv,yes
+N10.png,In [69],sign check: +0.0164 shown for 1 feature(s),+0.0164 x 1,results/feature_provenance_audit.csv,yes
+N10.png,In [69],sign check: +0.0600 shown for 12 feature(s),+0.0600 x 12,results/feature_provenance_audit.csv,yes
+N10.png,In [69],sign check: -0.0071 shown for 1 feature(s),-0.0071 x 1,results/feature_provenance_audit.csv,yes
+N10.png,In [69],sign check: -0.0183 shown for 1 feature(s),-0.0183 x 1,results/feature_provenance_audit.csv,yes
+N10.png,In [69],sign check: -0.1487 shown for 2 feature(s),-0.1487 x 2,results/feature_provenance_audit.csv,yes
+N11.png,In [70],"cross-check: XGBoost v3 caught at 1,248 flags equals threshold recall x 354",140,results/threshold_analysis.csv,yes
+N11.png,In [70],cross-check: flag volume equals caught / threshold precision,1248,results/threshold_analysis.csv,yes
+N11.png,In [70],cross-check: each comparison's groups sum to the 354 KEV positives,354,results/error_analysis_overlap.csv,yes
+E3.png,src/error_analysis.py,EPSS-only vs XGBoost v3: both (bar label),127,results/error_analysis_overlap.csv,yes
+E3.png,src/error_analysis.py,EPSS-only vs XGBoost v3: only_a (bar label),64,results/error_analysis_overlap.csv,yes
+E3.png,src/error_analysis.py,EPSS-only vs XGBoost v3: only_b (bar label),13,results/error_analysis_overlap.csv,yes
+E3.png,src/error_analysis.py,EPSS-only vs XGBoost v3: neither (bar label),150,results/error_analysis_overlap.csv,yes
+E3.png,src/error_analysis.py,EPSS-only vs Logistic Regression: both (bar label),140,results/error_analysis_overlap.csv,yes
+E3.png,src/error_analysis.py,EPSS-only vs Logistic Regression: only_a (bar label),51,results/error_analysis_overlap.csv,yes
+E3.png,src/error_analysis.py,EPSS-only vs Logistic Regression: only_b (bar label),17,results/error_analysis_overlap.csv,yes
+E3.png,src/error_analysis.py,EPSS-only vs Logistic Regression: neither (bar label),146,results/error_analysis_overlap.csv,yes
+E3.png,src/error_analysis.py,axis label: KEV positives and flag volume,"n = 354, top 1,248",results/error_analysis_overlap.csv; results/split_summary.csv (test kev_positive),yes
+E4.png,src/calibration_analysis.py,legend: CVEs per quantile bin (min to max),"8,701 to 8,924",results/calibration.csv,yes
+E4.png,src/calibration_analysis.py,"XGBoost v3 bin 1: point at (mean predicted, observed rate), n = 8,924","(0.001216, 0.000448)",results/calibration.csv,yes
+E4.png,src/calibration_analysis.py,"XGBoost v3 bin 2: point at (mean predicted, observed rate), n = 8,701","(0.002527, 0.000460)",results/calibration.csv,yes
+E4.png,src/calibration_analysis.py,"XGBoost v3 bin 3: point at (mean predicted, observed rate), n = 8,811","(0.002845, 0.000681)",results/calibration.csv,yes
+E4.png,src/calibration_analysis.py,"XGBoost v3 bin 4: point at (mean predicted, observed rate), n = 8,819","(0.003182, 0.000680)",results/calibration.csv,yes
+E4.png,src/calibration_analysis.py,"XGBoost v3 bin 5: point at (mean predicted, observed rate), n = 8,813","(0.003665, 0.001135)",results/calibration.csv,yes
+E4.png,src/calibration_analysis.py,"XGBoost v3 bin 6: point at (mean predicted, observed rate), n = 8,803","(0.004310, 0.001704)",results/calibration.csv,yes
+E4.png,src/calibration_analysis.py,"XGBoost v3 bin 7: point at (mean predicted, observed rate), n = 8,817","(0.005615, 0.002042)",results/calibration.csv,yes
+E4.png,src/calibration_analysis.py,"XGBoost v3 bin 8: point at (mean predicted, observed rate), n = 8,807","(0.007339, 0.002612)",results/calibration.csv,yes
+E4.png,src/calibration_analysis.py,"XGBoost v3 bin 9: point at (mean predicted, observed rate), n = 8,829","(0.009629, 0.006116)",results/calibration.csv,yes
+E4.png,src/calibration_analysis.py,"XGBoost v3 bin 10: point at (mean predicted, observed rate), n = 8,795","(0.020566, 0.024332)",results/calibration.csv,yes
+E4.png,src/calibration_analysis.py,"Logistic Regression bin 1: point at (mean predicted, observed rate), n = 8,812","(0.000027, 0.000454)",results/calibration.csv,yes
+E4.png,src/calibration_analysis.py,"Logistic Regression bin 2: point at (mean predicted, observed rate), n = 8,812","(0.000214, 0.000227)",results/calibration.csv,yes
+E4.png,src/calibration_analysis.py,"Logistic Regression bin 3: point at (mean predicted, observed rate), n = 8,812","(0.000418, 0.000567)",results/calibration.csv,yes
+E4.png,src/calibration_analysis.py,"Logistic Regression bin 4: point at (mean predicted, observed rate), n = 8,812","(0.000614, 0.000340)",results/calibration.csv,yes
+E4.png,src/calibration_analysis.py,"Logistic Regression bin 5: point at (mean predicted, observed rate), n = 8,812","(0.000849, 0.000908)",results/calibration.csv,yes
+E4.png,src/calibration_analysis.py,"Logistic Regression bin 6: point at (mean predicted, observed rate), n = 8,811","(0.001285, 0.000681)",results/calibration.csv,yes
+E4.png,src/calibration_analysis.py,"Logistic Regression bin 7: point at (mean predicted, observed rate), n = 8,812","(0.002233, 0.001702)",results/calibration.csv,yes
+E4.png,src/calibration_analysis.py,"Logistic Regression bin 8: point at (mean predicted, observed rate), n = 8,812","(0.003984, 0.003291)",results/calibration.csv,yes
+E4.png,src/calibration_analysis.py,"Logistic Regression bin 9: point at (mean predicted, observed rate), n = 8,812","(0.006342, 0.003858)",results/calibration.csv,yes
+E4.png,src/calibration_analysis.py,"Logistic Regression bin 10: point at (mean predicted, observed rate), n = 8,812","(0.019603, 0.028143)",results/calibration.csv,yes
+E1.png,src/generate_data_exploration_figures.py,KEV rate % of CVEs published in 2016,0.82,data/processed/features.parquet,yes
+E1.png,src/generate_data_exploration_figures.py,KEV rate % of CVEs published in 2017,0.61,data/processed/features.parquet,yes
+E1.png,src/generate_data_exploration_figures.py,KEV rate % of CVEs published in 2018,0.46,data/processed/features.parquet,yes
+E1.png,src/generate_data_exploration_figures.py,KEV rate % of CVEs published in 2019,0.74,data/processed/features.parquet,yes
+E1.png,src/generate_data_exploration_figures.py,KEV rate % of CVEs published in 2020,0.80,data/processed/features.parquet,yes
+E1.png,src/generate_data_exploration_figures.py,KEV rate % of CVEs published in 2021,1.06,data/processed/features.parquet,yes
+E1.png,src/generate_data_exploration_figures.py,KEV rate % of CVEs published in 2022,0.52,data/processed/features.parquet,yes
+E1.png,src/generate_data_exploration_figures.py,KEV rate % of CVEs published in 2023,0.57,data/processed/features.parquet,yes
+E1.png,src/generate_data_exploration_figures.py,KEV rate % of CVEs published in 2024,0.40,data/processed/features.parquet,yes
+E1.png,src/generate_data_exploration_figures.py,KEV rate % of CVEs published in 2025,0.40,data/processed/features.parquet,yes
+E1.png,src/generate_data_exploration_figures.py,train shaded period 2016-2022: yearly records and KEV positives sum to the split totals,2016-2022,results/split_summary.csv,yes
+E1.png,src/generate_data_exploration_figures.py,train KEV rate % (dashed line),0.705,results/split_summary.csv,yes
+E1.png,src/generate_data_exploration_figures.py,validation shaded period 2023-2023: yearly records and KEV positives sum to the split totals,2023-2023,results/split_summary.csv,yes
+E1.png,src/generate_data_exploration_figures.py,validation KEV rate % (dashed line),0.569,results/split_summary.csv,yes
+E1.png,src/generate_data_exploration_figures.py,test shaded period 2024-2025: yearly records and KEV positives sum to the split totals,2024-2025,results/split_summary.csv,yes
+E1.png,src/generate_data_exploration_figures.py,test KEV rate % (dashed line),0.402,results/split_summary.csv,yes
+E2.png,src/generate_data_exploration_figures.py,"train historical EPSS coverage %, all records",34.7,data/processed/features.parquet; same value as N3,yes
+E2.png,src/generate_data_exploration_figures.py,"train historical EPSS coverage %, KEV positives",34.7,data/processed/features.parquet; same value as N3,yes
+E2.png,src/generate_data_exploration_figures.py,train records (axis label),"118,451",results/split_summary.csv,yes
+E2.png,src/generate_data_exploration_figures.py,train KEV positives (axis label),835,results/split_summary.csv,yes
+E2.png,src/generate_data_exploration_figures.py,"validation historical EPSS coverage %, all records",100.0,data/processed/features.parquet; same value as N3,yes
+E2.png,src/generate_data_exploration_figures.py,"validation historical EPSS coverage %, KEV positives",100.0,data/processed/features.parquet; same value as N3,yes
+E2.png,src/generate_data_exploration_figures.py,validation records (axis label),"28,817",results/split_summary.csv,yes
+E2.png,src/generate_data_exploration_figures.py,validation KEV positives (axis label),164,results/split_summary.csv,yes
+E2.png,src/generate_data_exploration_figures.py,"test historical EPSS coverage %, all records",99.4,data/processed/features.parquet; same value as N3,yes
+E2.png,src/generate_data_exploration_figures.py,"test historical EPSS coverage %, KEV positives",100.0,data/processed/features.parquet; same value as N3,yes
+E2.png,src/generate_data_exploration_figures.py,test records (axis label),"88,119",results/split_summary.csv,yes
+E2.png,src/generate_data_exploration_figures.py,test KEV positives (axis label),354,results/split_summary.csv,yes

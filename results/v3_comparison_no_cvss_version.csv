@@ -1,0 +1,5 @@
+model,split,n_features,roc_auc,pr_auc,precision@0.5,recall@0.5,f1@0.5,n_rows
+XGBoost v3 (tuned + grouped-CWE),validation,19,0.8389017495294835,0.16165748844543193,0.0,0.0,0.0,28817
+XGBoost v3 (tuned + grouped-CWE),test,19,0.8562653670996734,0.20682420833553056,0.0,0.0,0.0,88119
+XGBoost v3 without cvss_version,validation,18,0.828519743814337,0.15453407176961492,0.0,0.0,0.0,28817
+XGBoost v3 without cvss_version,test,18,0.8488838001841719,0.20394359325695824,0.0,0.0,0.0,88119

@@ -1,0 +1,9 @@
+quantity,type,point_estimate,ci_lower_95,ci_upper_95,excludes_zero,source_of_point_estimate,n_resamples,seed,n_test_rows,n_test_kev_positive
+EPSS-only,model,0.27789663324094394,0.23109152557641485,0.32805964293344275,,baseline_comparison.csv: EPSS-only,1000,42,88119,354
+Logistic Regression,model,0.23729301363075,0.19105443851775467,0.28717685373350826,,baseline_comparison.csv: Logistic Regression,1000,42,88119,354
+XGBoost v3,model,0.20682420833553056,0.16219773979251503,0.2579584456675111,,baseline_comparison.csv: XGBoost multi-factor (v3 grouped-CWE),1000,42,88119,354
+Scoring v2,model,0.07411456649431356,0.052154951316910045,0.1041642447710533,,baseline_comparison.csv: Multi-factor scoring algorithm (v2 evidence-informed),1000,42,88119,354
+CVSS-only,model,0.012937025373981783,0.010582806573685904,0.01668445607820795,,baseline_comparison.csv: CVSS-only,1000,42,88119,354
+EPSS-only minus XGBoost v3,paired difference,0.07107242490541338,0.035938077116554286,0.10093749256647026,True,difference of the two model rows above,1000,42,88119,354
+EPSS-only minus Logistic Regression,paired difference,0.04060361961019393,0.02040798656548636,0.06145862672712838,True,difference of the two model rows above,1000,42,88119,354
+Logistic Regression minus XGBoost v3,paired difference,0.030468805295219448,0.004025368379678381,0.053855894934067325,True,difference of the two model rows above,1000,42,88119,354

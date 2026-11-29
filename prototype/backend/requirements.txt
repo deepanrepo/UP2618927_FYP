@@ -1,0 +1,4 @@
+-r ../../requirements.txt
+fastapi
+uvicorn[standard]
+anthropic==2.3.0

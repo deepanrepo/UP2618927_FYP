@@ -1,0 +1,3 @@
+comparison,model_a,model_b,flags,kev_positives,a_caught,b_caught,both,only_a,only_b,neither,a_cutoff_score,a_rows_tied_at_cutoff,b_cutoff_score,b_rows_tied_at_cutoff
+EPSS-only vs XGBoost v3,EPSS-only,XGBoost v3,1248,354,191,140,127,64,13,150,0.00658,1,0.024624349549412727,1
+EPSS-only vs Logistic Regression,EPSS-only,Logistic Regression,1248,354,191,157,140,51,17,146,0.00658,1,0.020268408927214168,1
