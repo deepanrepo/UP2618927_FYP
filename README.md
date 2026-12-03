@@ -200,6 +200,12 @@ cp .env.example .env    # optionally set NVD_API_KEY (faster NVD fetch)
 | 11. SHAP figures | `src/shap_validation.py`, `src/generate_final_figures.py`, `src/export_demo_waterfalls.py` | `results/shap_*`, `results/figures_final/` |
 | 12. Exports | `src/export_dataset_csv.py`, `src/export_split_summary.py`, `src/export_cvss_version_kev.py`, `src/export_mlflow_runs.py` | `data/processed/features.csv`, `results/split_summary.csv`, `results/cvss_version_kev_counts.csv`, `results/mlflow_runs.csv` |
 | 13. Prototype analysis pages | `src/export_evaluation_curves.py`, `src/export_shap_summary.py` | `results/evaluation_curves.json`, `results/shap_mean_abs.csv`, `results/shap_internet_exposure_direction.csv` |
+| 14. Robustness checks and raw-data manifest | `src/common_cohort_check.py`, `src/common_window_check.py`, `src/raw_data_manifest.py` | `results/common_cohort_comparison.csv`, `results/common_cohort_bootstrap.csv`, `results/common_window_comparison.csv`, `results/common_window_bootstrap.csv`, `results/raw_data_manifest.csv` |
+
+Steps 1 to 3 need the raw downloads (`data/raw/`, not committed); `results/raw_data_manifest.csv` lists every
+raw file with its snapshot or release date, download date, size and SHA-256, and `src/raw_data_manifest.py`
+rebuilds it from a copy of `data/raw/`. Steps 4 to 14 (apart from the manifest), the notebooks and the prototype
+start from the committed `data/processed/features.parquet` and need no raw data.
 
 The training and evaluation scripts in steps 4 to 9 append their rows to `results/baseline_comparison.csv`
 and log a new MLflow run each time, so re-running one against the committed files duplicates its rows and
